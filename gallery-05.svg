@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" role="img" aria-label="Moonlit floral arch with stars and gold rings on deep plum">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34121e"/>
+      <stop offset=".5" stop-color="#28101a"/>
+      <stop offset="1" stop-color="#1a080e"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f4e3c3" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#d9b77c" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#d9b77c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="archGlow" cx=".5" cy=".45" r=".55">
+      <stop offset="0" stop-color="#b58a4a" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#b58a4a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4e3c3"/>
+      <stop offset=".5" stop-color="#d9b77c"/>
+      <stop offset="1" stop-color="#a97c3d"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".065"/></feComponentTransfer>
+    </filter>
+    <g id="star">
+      <path d="M0-9 2.2-2.2 9 0 2.2 2.2 0 9-2.2 2.2-9 0-2.2-2.2Z" fill="#f0dcb5"/>
+    </g>
+    <g id="vine">
+      <path d="M0 0c18-40 52-60 94-60" fill="none" stroke="url(#gold)" stroke-width="1.3"/>
+      <path d="M24-22c2-24 14-40 36-48 0 24-12 40-36 48Z" fill="#d9b77c" opacity=".14"/>
+      <path d="M52-52c16-8 32-4 44 12-17 8-32 4-44-12Z" fill="#d9b77c" opacity=".12"/>
+      <circle cx="94" cy="-60" r="12" fill="none" stroke="#d9b77c" stroke-opacity=".55"/>
+      <circle cx="94" cy="-60" r="5" fill="#d9b77c" opacity=".3"/>
+    </g>
+  </defs>
+
+  <rect width="1000" height="1250" fill="url(#bg)"/>
+  <ellipse cx="500" cy="600" rx="470" ry="520" fill="url(#archGlow)"/>
+  <circle cx="768" cy="238" r="210" fill="url(#moonGlow)"/>
+  <circle cx="768" cy="238" r="86" fill="#f4e8cf"/>
+  <circle cx="798" cy="218" r="78" fill="#2b101a"/>
+
+  <!-- stars -->
+  <g opacity=".9">
+    <use href="#star" transform="translate(168 180) scale(.9)"/>
+    <use href="#star" transform="translate(300 98) scale(.5)"/>
+    <use href="#star" transform="translate(858 462) scale(.6)"/>
+    <use href="#star" transform="translate(118 520) scale(.45)"/>
+    <use href="#star" transform="translate(650 118) scale(.5)"/>
+    <use href="#star" transform="translate(880 700) scale(.35)"/>
+    <use href="#star" transform="translate(240 350) scale(.3)"/>
+  </g>
+  <g fill="#f0dcb5">
+    <circle cx="410" cy="180" r="2" opacity=".7"/>
+    <circle cx="530" cy="128" r="1.4" opacity=".5"/>
+    <circle cx="654" cy="330" r="1.8" opacity=".55"/>
+    <circle cx="140" cy="360" r="1.4" opacity=".45"/>
+    <circle cx="860" cy="360" r="1.8" opacity=".5"/>
+    <circle cx="760" cy="560" r="1.2" opacity=".4"/>
+    <circle cx="190" cy="680" r="1.6" opacity=".4"/>
+    <circle cx="560" cy="240" r="1.2" opacity=".45"/>
+    <circle cx="320" cy="820" r="1.4" opacity=".35"/>
+  </g>
+
+  <!-- frame -->
+  <rect x="54" y="54" width="892" height="1142" fill="none" stroke="#d9b77c" stroke-opacity=".3"/>
+  <rect x="70" y="70" width="860" height="1110" fill="none" stroke="#d9b77c" stroke-opacity=".14"/>
+
+  <!-- arch -->
+  <path d="M252 1078V570a248 248 0 0 1 496 0v508" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-opacity=".85"/>
+  <path d="M274 1078V574a226 226 0 0 1 452 0v504" fill="none" stroke="#d9b77c" stroke-opacity=".28" stroke-dasharray="2 8"/>
+  <path d="M252 1078h496" stroke="#d9b77c" stroke-opacity=".28"/>
+
+  <!-- moonlit inner haze -->
+  <path d="M274 1078V574a226 226 0 0 1 452 0v504Z" fill="#b58a4a" opacity=".035"/>
+
+  <!-- floral vines around arch -->
+  <g transform="translate(238 1070) rotate(-56)">
+    <use href="#vine"/>
+  </g>
+  <g transform="translate(762 1070) scale(-1 1) rotate(-56)">
+    <use href="#vine"/>
+  </g>
+  <g transform="translate(300 732) rotate(-92) scale(.9)">
+    <use href="#vine"/>
+  </g>
+  <g transform="translate(700 732) scale(-1 1) rotate(-92) scale(.9)">
+    <use href="#vine"/>
+  </g>
+
+  <!-- little blossoms along the base -->
+  <g fill="#f4e3c3">
+    <circle cx="320" cy="1020" r="5"/><circle cx="308" cy="1008" r="3"/><circle cx="334" cy="1010" r="3"/>
+    <circle cx="680" cy="1020" r="5"/><circle cx="692" cy="1008" r="3"/><circle cx="666" cy="1010" r="3"/>
+    <circle cx="386" cy="1062" r="3.4"/><circle cx="614" cy="1062" r="3.4"/>
+  </g>
+  <g stroke="#d9b77c" fill="none" stroke-opacity=".45">
+    <path d="M300 1078c24-38 58-58 98-60"/>
+    <path d="M700 1078c-24-38-58-58-98-60"/>
+  </g>
+
+  <!-- rings floating within the arch -->
+  <g transform="translate(500 608)" fill="none" stroke="url(#gold)" stroke-width="2.6">
+    <circle cx="-34" cy="0" r="56"/>
+    <circle cx="34" cy="0" r="56"/>
+    <path d="M-34-56 0-84l34 28" stroke-width="1.2" opacity=".6"/>
+    <path d="M0-84v-16" stroke-width="1.2" opacity=".6"/>
+  </g>
+
+  <!-- text -->
+  <text x="500" y="838" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50" fill="#f0dcb5">under the same moon</text>
+  <path d="M370 872h260" stroke="#d9b77c" stroke-opacity=".45"/>
+  <text x="500" y="916" text-anchor="middle" font-family="Jost, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="7" fill="#d9b77c">FOR ALL THE YEARS TO COME</text>
+
+  <!-- fireflies -->
+  <g fill="#f4e3c3" filter="url(#soft)">
+    <circle cx="196" cy="900" r="4" opacity=".5"/>
+    <circle cx="820" cy="860" r="3" opacity=".45"/>
+    <circle cx="280" cy="520" r="2.6" opacity=".4"/>
+    <circle cx="740" cy="470" r="3" opacity=".4"/>
+    <circle cx="640" cy="980" r="2.4" opacity=".35"/>
+  </g>
+  <text x="500" y="1068" text-anchor="middle" font-family="Jost, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="6" fill="#d9b77c" opacity=".65">PRIYA &amp; VIBHU · 2027</text>
+
+  <rect width="1000" height="1250" filter="url(#grain)" opacity=".55"/>
+</svg>
